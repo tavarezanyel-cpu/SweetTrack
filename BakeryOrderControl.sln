@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{9D82713B-3B84-482F-814A-90BB638153BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BakeryOrderControl.Domain", "src\BakeryOrderControl.Domain\BakeryOrderControl.Domain.csproj", "{F43680CA-E13F-4271-86DB-959C2C8B841F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BakeryOrderControl.Contracts", "src\BakeryOrderControl.Contracts\BakeryOrderControl.Contracts.csproj", "{45C2B760-FF23-4EEB-A81E-A9E7485BF252}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BakeryOrderControl.Application", "src\BakeryOrderControl.Application\BakeryOrderControl.Application.csproj", "{B1E30EF9-4D2E-4E2E-B577-F64494D2E0DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BakeryOrderControl.Persistence", "src\BakeryOrderControl.Persistence\BakeryOrderControl.Persistence.csproj", "{529B8B1D-CC9E-4DFB-A53A-395223A61606}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BakeryOrderControl.Api", "src\BakeryOrderControl.Api\BakeryOrderControl.Api.csproj", "{2B8F505C-E59E-43A9-B11F-2B710007BC88}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BakeryOrderControl.WinForms", "src\BakeryOrderControl.WinForms\BakeryOrderControl.WinForms.csproj", "{7A3C1D52-4B8E-4F6A-9C21-5D0E8B7F1A34}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F43680CA-E13F-4271-86DB-959C2C8B841F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F43680CA-E13F-4271-86DB-959C2C8B841F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F43680CA-E13F-4271-86DB-959C2C8B841F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F43680CA-E13F-4271-86DB-959C2C8B841F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45C2B760-FF23-4EEB-A81E-A9E7485BF252}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45C2B760-FF23-4EEB-A81E-A9E7485BF252}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45C2B760-FF23-4EEB-A81E-A9E7485BF252}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45C2B760-FF23-4EEB-A81E-A9E7485BF252}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B1E30EF9-4D2E-4E2E-B577-F64494D2E0DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1E30EF9-4D2E-4E2E-B577-F64494D2E0DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1E30EF9-4D2E-4E2E-B577-F64494D2E0DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1E30EF9-4D2E-4E2E-B577-F64494D2E0DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{529B8B1D-CC9E-4DFB-A53A-395223A61606}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{529B8B1D-CC9E-4DFB-A53A-395223A61606}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{529B8B1D-CC9E-4DFB-A53A-395223A61606}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{529B8B1D-CC9E-4DFB-A53A-395223A61606}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B8F505C-E59E-43A9-B11F-2B710007BC88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B8F505C-E59E-43A9-B11F-2B710007BC88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B8F505C-E59E-43A9-B11F-2B710007BC88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B8F505C-E59E-43A9-B11F-2B710007BC88}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A3C1D52-4B8E-4F6A-9C21-5D0E8B7F1A34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A3C1D52-4B8E-4F6A-9C21-5D0E8B7F1A34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A3C1D52-4B8E-4F6A-9C21-5D0E8B7F1A34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A3C1D52-4B8E-4F6A-9C21-5D0E8B7F1A34}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F43680CA-E13F-4271-86DB-959C2C8B841F} = {9D82713B-3B84-482F-814A-90BB638153BC}
+		{45C2B760-FF23-4EEB-A81E-A9E7485BF252} = {9D82713B-3B84-482F-814A-90BB638153BC}
+		{B1E30EF9-4D2E-4E2E-B577-F64494D2E0DA} = {9D82713B-3B84-482F-814A-90BB638153BC}
+		{529B8B1D-CC9E-4DFB-A53A-395223A61606} = {9D82713B-3B84-482F-814A-90BB638153BC}
+		{2B8F505C-E59E-43A9-B11F-2B710007BC88} = {9D82713B-3B84-482F-814A-90BB638153BC}
+		{7A3C1D52-4B8E-4F6A-9C21-5D0E8B7F1A34} = {9D82713B-3B84-482F-814A-90BB638153BC}
+	EndGlobalSection
+EndGlobal

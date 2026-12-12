@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.*" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BakeryOrderControl.Application\BakeryOrderControl.Application.csproj" />
+    <ProjectReference Include="..\BakeryOrderControl.Persistence\BakeryOrderControl.Persistence.csproj" />
+    <ProjectReference Include="..\BakeryOrderControl.Contracts\BakeryOrderControl.Contracts.csproj" />
+  </ItemGroup>
+</Project>

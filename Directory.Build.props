@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- Esta solución no usa workloads de .NET (MAUI, WebAssembly, etc.).
+         Evita cargar sus manifiestos, que están incompletos en esta PC. -->
+    <MSBuildEnableWorkloadResolver>false</MSBuildEnableWorkloadResolver>
+  </PropertyGroup>
+</Project>
